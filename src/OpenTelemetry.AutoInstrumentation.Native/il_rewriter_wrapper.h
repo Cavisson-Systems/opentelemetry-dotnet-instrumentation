@@ -27,6 +27,7 @@ public:
     ILInstr* LoadNull() const;
     ILInstr* LoadInt64(INT64 value) const;
     ILInstr* LoadInt32(INT32 value) const;
+    ILInstr* LoadString(mdString token) const;
     ILInstr* LoadArgument(UINT16 index) const;
     ILInstr* LoadArgumentRef(UINT16 index) const;
     ILInstr* LoadFieldAddress(mdFieldDef field_def, bool is_static = false) const;

@@ -153,7 +153,7 @@ public sealed class RuntimeAsyncEndMethodHandlerTests
         var target = new Target();
         CallTargetInvoker.EnsureRuntimeAsyncCallbacksSupported<TaskReturningAsyncIntegration, Target, int, Task<int>>();
 
-        var state = CallTargetInvoker.BeginMethod<TaskReturningAsyncIntegration, Target>(target);
+        var state = CallTargetInvoker.BeginMethod<TaskReturningAsyncIntegration, Target>("Target.Method", target);
 
         var result = CallTargetInvoker.EndMethodRuntimeAsync<TaskReturningAsyncIntegration, Target, int, Task<int>>(
             target, 7, null, in state);
@@ -170,7 +170,7 @@ public sealed class RuntimeAsyncEndMethodHandlerTests
         var target = new Target();
         CallTargetInvoker.EnsureRuntimeAsyncCallbacksSupported<TaskReturningNonGenericAsyncIntegration, Target, Task>();
 
-        var state = CallTargetInvoker.BeginMethod<TaskReturningNonGenericAsyncIntegration, Target>(target);
+        var state = CallTargetInvoker.BeginMethod<TaskReturningNonGenericAsyncIntegration, Target>("Target.Method", target);
 
         CallTargetInvoker.EndMethodRuntimeAsync<TaskReturningNonGenericAsyncIntegration, Target, Task>(
             target, null, in state);

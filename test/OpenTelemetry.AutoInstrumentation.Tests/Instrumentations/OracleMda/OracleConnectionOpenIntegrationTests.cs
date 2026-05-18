@@ -41,10 +41,11 @@ public class OracleConnectionOpenIntegrationTests
             .Single(method =>
                 method.Name == nameof(CallTargetInvoker.BeginMethod) &&
                 method.GetGenericArguments().Length == argumentTypes.Length + 2 &&
-                method.GetParameters().Length == argumentTypes.Length + 1)
+                method.GetParameters().Length == argumentTypes.Length + 2)
             .MakeGenericMethod([integrationType, typeof(FakeOracleConnection), .. argumentTypes]);
 
-        object?[] arguments = [connection, .. argumentTypes.Select(Activator.CreateInstance)];
+        // BeginMethod receives the instrumented "TypeName.MethodName" as its first argument.
+        object?[] arguments = [$"{OracleMdaConstants.OracleConnectionTypeName}.{methodName}", connection, .. argumentTypes.Select(Activator.CreateInstance)];
 
         try
         {
