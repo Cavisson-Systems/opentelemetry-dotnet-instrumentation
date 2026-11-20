@@ -23,9 +23,9 @@
         { _W("OpenTelemetry.Api"), {1, 0, 0, 0} }, \
         { _W("OpenTelemetry.Api.ProviderBuilderExtensions"), {1, 0, 0, 0} }, \
         { _W("OpenTelemetry.AutoInstrumentation"), {auto_major, 0, 0, 0} }, \
-        { _W("OpenTelemetry.AutoInstrumentation.AspNetCoreBootstrapper"), {1, 0, 0, 0} }, \
-        { _W("OpenTelemetry.AutoInstrumentation.Loader"), {1, 0, 0, 0} }, \
-        { _W("OpenTelemetry.AutoInstrumentation.StartupHook"), {1, 0, 0, 0} }, \
+        { _W("OpenTelemetry.AutoInstrumentation.AspNetCoreBootstrapper"), {0, 0, 0, 0} }, \
+        { _W("OpenTelemetry.AutoInstrumentation.Loader"), {0, 0, 0, 0} }, \
+        { _W("OpenTelemetry.AutoInstrumentation.StartupHook"), {0, 0, 0, 0} }, \
         { _W("OpenTelemetry.Exporter.Console"), {1, 0, 0, 0} }, \
         { _W("OpenTelemetry.Exporter.OpenTelemetryProtocol"), {1, 0, 0, 0} }, \
         { _W("OpenTelemetry.Exporter.Prometheus.HttpListener"), {1, 0, 0, 0} }, \
@@ -72,9 +72,9 @@
         { _W("OpenTelemetry.Api"), {1, 0, 0, 0} }, \
         { _W("OpenTelemetry.Api.ProviderBuilderExtensions"), {1, 0, 0, 0} }, \
         { _W("OpenTelemetry.AutoInstrumentation"), {auto_major, 0, 0, 0} }, \
-        { _W("OpenTelemetry.AutoInstrumentation.AspNetCoreBootstrapper"), {1, 0, 0, 0} }, \
-        { _W("OpenTelemetry.AutoInstrumentation.Loader"), {1, 0, 0, 0} }, \
-        { _W("OpenTelemetry.AutoInstrumentation.StartupHook"), {1, 0, 0, 0} }, \
+        { _W("OpenTelemetry.AutoInstrumentation.AspNetCoreBootstrapper"), {0, 0, 0, 0} }, \
+        { _W("OpenTelemetry.AutoInstrumentation.Loader"), {0, 0, 0, 0} }, \
+        { _W("OpenTelemetry.AutoInstrumentation.StartupHook"), {0, 0, 0, 0} }, \
         { _W("OpenTelemetry.Exporter.Console"), {1, 0, 0, 0} }, \
         { _W("OpenTelemetry.Exporter.OpenTelemetryProtocol"), {1, 0, 0, 0} }, \
         { _W("OpenTelemetry.Exporter.Prometheus.HttpListener"), {1, 0, 0, 0} }, \
@@ -121,9 +121,9 @@
         { _W("OpenTelemetry.Api"), {1, 0, 0, 0} }, \
         { _W("OpenTelemetry.Api.ProviderBuilderExtensions"), {1, 0, 0, 0} }, \
         { _W("OpenTelemetry.AutoInstrumentation"), {auto_major, 0, 0, 0} }, \
-        { _W("OpenTelemetry.AutoInstrumentation.AspNetCoreBootstrapper"), {1, 0, 0, 0} }, \
-        { _W("OpenTelemetry.AutoInstrumentation.Loader"), {1, 0, 0, 0} }, \
-        { _W("OpenTelemetry.AutoInstrumentation.StartupHook"), {1, 0, 0, 0} }, \
+        { _W("OpenTelemetry.AutoInstrumentation.AspNetCoreBootstrapper"), {0, 0, 0, 0} }, \
+        { _W("OpenTelemetry.AutoInstrumentation.Loader"), {0, 0, 0, 0} }, \
+        { _W("OpenTelemetry.AutoInstrumentation.StartupHook"), {0, 0, 0, 0} }, \
         { _W("OpenTelemetry.Exporter.Console"), {1, 0, 0, 0} }, \
         { _W("OpenTelemetry.Exporter.OpenTelemetryProtocol"), {1, 0, 0, 0} }, \
         { _W("OpenTelemetry.Exporter.Prometheus.HttpListener"), {1, 0, 0, 0} }, \
